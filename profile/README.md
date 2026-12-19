@@ -1,4 +1,7 @@
-![KYA-OS](./kya-os.png)
+<picture>
+  <source media="(max-width: 640px)" srcset="./kya-os-mobile.png">
+  <img width="100%" src="./kya-os.png" alt="KYA-OS — Know Your Agent Operating System">
+</picture>
 
 # Give agents permissions you can verify.
 
